@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Les Appartements Aetheria</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="inner-page estate-page">
+    <main class="inner-shell estate-shell">
+      <div class="arc-bg light-arcs"></div>
+
+      <section class="estate-layout">
+        <aside class="estate-sidebar">
+          <img
+            class="estate-logo"
+            src="assets/logo-aetheria.png.png"
+            alt="Logo Aetheria"
+          />
+
+          <nav class="estate-menu">
+            <button
+              class="estate-menu-item is-active"
+              type="button"
+              data-view="home"
+            >
+              ⌂ Accueil
+            </button>
+            <button class="estate-menu-item" type="button" data-view="gallery">
+              🖼 Galerie photos
+            </button>
+            <button class="estate-menu-item" type="button" data-view="video">
+              ▶ Projection vidéo
+            </button>
+            <button class="estate-menu-item" type="button" data-view="book">
+              📘 Book de vente
+            </button>
+            <button class="estate-menu-item" type="button" data-view="specs">
+              📄 Fiche de prestations
+            </button>
+          </nav>
+        </aside>
+
+        <section class="estate-content">
+          <a
+            class="estate-back-dot"
+            href="projet.html"
+            aria-label="Retour projet"
+            >←</a
+          >
+          <h1 class="estate-title">LES APPARTEMENTS AETHERIA</h1>
+
+          <div class="estate-stage">
+            <div class="estate-view is-active" data-view-panel="home">
+              <div class="estate-map-wrap">
+                <div class="estate-map-frame" id="appartMap">
+                  <div class="estate-map state-zones">
+                    <button class="zone-chip z1" type="button">
+                      TRANCHE 1
+                    </button>
+                    <button class="zone-chip z2" type="button">
+                      TRANCHE 2
+                    </button>
+                    <button class="zone-chip z3" type="button">
+                      TRANCHE 3
+                    </button>
+                    <button class="zone-chip z4" type="button">
+                      TRANCHE 4
+                    </button>
+                  </div>
+                  <div class="estate-map state-detail hidden"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="estate-view" data-view-panel="gallery">
+              <div class="estate-placeholder">
+                <h2>Galerie photos</h2>
+                <p>Zone prête à recevoir vos images.</p>
+                <div class="estate-gallery-grid">
+                  <div class="ph">Photo 1</div>
+                  <div class="ph">Photo 2</div>
+                  <div class="ph">Photo 3</div>
+                  <div class="ph">Photo 4</div>
+                  <div class="ph">Photo 5</div>
+                  <div class="ph">Photo 6</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="estate-view" data-view-panel="video">
+              <div class="estate-video-box estate-video-box-full">
+                <iframe
+                  src="https://vrstudio3d.com/aetheria"
+                  title="Visite virtuelle Aetheria"
+                  loading="lazy"
+                  allowfullscreen
+                ></iframe>
+              </div>
+            </div>
+
+            <div class="estate-view" data-view-panel="book">
+              <div class="estate-placeholder">
+                <h2>Book de vente</h2>
+                <p>Le document sera affiché dans ce cadre.</p>
+                <div class="estate-doc-box">FRAME BOOK DE VENTE</div>
+              </div>
+            </div>
+
+            <div class="estate-view" data-view-panel="specs">
+              <div class="estate-placeholder">
+                <h2>Fiche de prestations</h2>
+                <p>La fiche détaillée sera disponible ici.</p>
+                <div class="estate-doc-box">FRAME FICHE PRESTATIONS</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="estate-bottom-actions">
+            <a class="estate-btn estate-btn-light" href="projet.html"
+              >← Le projet</a
+            >
+            <a class="estate-btn estate-btn-primary" href="pavillons.html"
+              >Les villas AETHERIA →</a
+            >
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <script>
+      (function () {
+        const menuItems = document.querySelectorAll(".estate-menu-item");
+        const panels = document.querySelectorAll(".estate-view");
+
+        const map = document.getElementById("appartMap");
+        const zones = map.querySelector(".state-zones");
+        const detail = map.querySelector(".state-detail");
+
+        menuItems.forEach((item) => {
+          item.addEventListener("click", () => {
+            const target = item.dataset.view;
+
+            menuItems.forEach((i) => i.classList.remove("is-active"));
+            item.classList.add("is-active");
+
+            panels.forEach((panel) => {
+              panel.classList.toggle(
+                "is-active",
+                panel.dataset.viewPanel === target,
+              );
+            });
+          });
+        });
+
+        zones.querySelectorAll(".zone-chip").forEach((chip) => {
+          chip.addEventListener("click", () => {
+            zones.classList.add("hidden");
+            detail.classList.remove("hidden");
+          });
+        });
+
+        detail.addEventListener("click", () => {
+          detail.classList.add("hidden");
+          zones.classList.remove("hidden");
+        });
+      })();
+    </script>
+  </body>
+</html>
