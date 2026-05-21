@@ -1,0 +1,584 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Les Appartements Aetheria - Tranche 1 - F2</title>
+    <link rel="stylesheet" href="../../styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+  </head>
+  <body class="inner-page estate-page">
+    <main class="inner-shell estate-shell">
+      <div class="arc-bg light-arcs"></div>
+
+      <section class="estate-layout">
+        <aside class="estate-sidebar">
+          <img
+            class="estate-logo"
+            src="../../assets/logo-aetheria.png"
+            alt="Logo Aetheria"
+          />
+
+          <div class="estate-menu-mobile-head">
+            <button
+              class="estate-menu-toggle"
+              type="button"
+              aria-label="Afficher le menu"
+              aria-expanded="false"
+              aria-controls="estateMenu"
+            >
+              <i class="fa-solid fa-bars" aria-hidden="true"></i>
+            </button>
+            <span class="estate-menu-current">Tranche 1</span>
+          </div>
+
+          <nav class="estate-menu" id="estateMenu">
+            <a
+              href="../index.html"
+              class="estate-menu-item"
+              style="text-decoration: none; display: block"
+            >
+              <i class="fa-solid fa-house" aria-hidden="true"></i>
+              <span>Accueil</span>
+            </a>
+            <a
+              href="./index.html"
+              class="estate-menu-item"
+              style="text-decoration: none; display: block"
+            >
+              <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
+              <span>Tranche 1</span>
+            </a>
+
+            <a
+              href="./f2.html"
+              class="estate-menu-item is-active"
+              style="text-decoration: none; display: block"
+            >
+              <i class="fa-regular fa-building" aria-hidden="true"></i>
+              <span>Appartements F2</span>
+            </a>
+            <a
+              href="./f3.html"
+              class="estate-menu-item"
+              style="text-decoration: none; display: block"
+            >
+              <i class="fa-regular fa-building" aria-hidden="true"></i>
+              <span>Appartements F3</span>
+            </a>
+            <a
+              href="./f4.html"
+              class="estate-menu-item"
+              style="text-decoration: none; display: block"
+            >
+              <i class="fa-regular fa-building" aria-hidden="true"></i>
+              <span>Appartements F4</span>
+            </a>
+          </nav>
+        </aside>
+
+        <section class="estate-content">
+          <div class="estate-top-actions">
+            <a class="estate-btn estate-btn-light" href="../../projet.html"
+              >← Projet</a
+            >
+            <a
+              class="estate-btn estate-btn-primary"
+              href="../../villas/index.html"
+              >Villas AETHERIA →</a
+            >
+          </div>
+          <h1 class="estate-title">TRANCHE 1 - APPARTEMENTS F2</h1>
+
+          <div class="estate-stage">
+            <div class="estate-view is-active">
+              <div class="estate-map-wrap">
+                <div
+                  class="estate-f3-visual"
+                  aria-label="Plans Appartements F2"
+                >
+                  <div class="estate-f3-entry is-active" id="estateF3Entry">
+                    <div
+                      class="estate-f3-entry-image-wrap"
+                      id="estateF3ImageWrap"
+                    >
+                      <img
+                        class="estate-f3-entry-image"
+                        src="../../assets/appartement/tranche1-type.jpg"
+                        alt="Tranche 1 F2"
+                      />
+
+                      <button
+                        type="button"
+                        class="estate-f3-hotspot imm-13"
+                        style="top: 26%; left: 36%"
+                        aria-label="Entrée immeuble 13"
+                      ></button>
+                    </div>
+                  </div>
+
+                  <!-- <div class="estate-f3-cards-state" id="estateF3CardsState">
+                    <div class="estate-f3-cards">
+                      <article
+                        class="estate-f3-card is-clickable"
+                        data-title="F2 : Type 2"
+                        data-image="../../assets/appartement/plan/f3-type2.jpg"
+                      >
+                        <h3 class="estate-f3-card-title">F2 : Type 2</h3>
+                        <div class="estate-f3-card-image-wrap">
+                          <img
+                            class="estate-f3-card-image"
+                            src="../../assets/appartement/plan/f3-type2.jpg"
+                            alt="Plan F2 Type 2"
+                          />
+                        </div>
+                        <p class="estate-f3-card-desc">
+                          Appartement F2 compact, idéal pour un usage familial
+                          optimisé.
+                        </p>
+                      </article>
+
+                      <article
+                        class="estate-f3-card is-clickable"
+                        data-title="F2 : Type 4"
+                        data-image="../../assets/appartement/plan/f3-type4.jpg"
+                      >
+                        <h3 class="estate-f3-card-title">F2 : Type 4</h3>
+                        <div class="estate-f3-card-image-wrap">
+                          <img
+                            class="estate-f3-card-image"
+                            src="../../assets/appartement/plan/f3-type4.jpg"
+                            alt="Plan F2 Type 4"
+                          />
+                        </div>
+                        <p class="estate-f3-card-desc">
+                          Distribution moderne avec espaces de vie spacieux et
+                          lumineux.
+                        </p>
+                      </article>
+
+                      <article
+                        class="estate-f3-card is-clickable"
+                        data-title="F2 : Type 5"
+                        data-image="../../assets/appartement/plan/f3-type5.jpg"
+                      >
+                        <h3 class="estate-f3-card-title">F2 : Type 5</h3>
+                        <div class="estate-f3-card-image-wrap">
+                          <img
+                            class="estate-f3-card-image"
+                            src="../../assets/appartement/plan/f3-type5.jpg"
+                            alt="Plan F2 Type 5"
+                          />
+                        </div>
+                        <p class="estate-f3-card-desc">
+                          Configuration premium offrant plus de confort et de
+                          fluidité.
+                        </p>
+                      </article>
+                    </div>
+                  </div> -->
+
+                  <div class="estate-f3-detail-state" id="estateF3DetailState">
+                    <div class="estate-f3-detail-layout">
+                      <div class="estate-f3-detail-left">
+                        <h3
+                          class="estate-f3-detail-title"
+                          id="estateF3DetailTitle"
+                        ></h3>
+                        <p class="estate-f3-detail-text">
+                          Surface Construite : de 101 m² à 103 m²
+                        </p>
+                        <p>Composition :</p>
+                        <ul>
+                          <li>1 chambre</li>
+                          <li>Salon</li>
+                          <li>1 salle de bain</li>
+                          <li>Cuisine</li>
+                          <li>Balcons</li>
+                        </ul>
+
+                        <!-- <button
+                          type="button"
+                          class="estate-f3-back-btn"
+                          id="estateF3BackBtn"
+                        >
+                          ← Retour aux types F2
+                        </button> -->
+                      </div>
+                      <div class="estate-f3-detail-right">
+                        <img
+                          id="estateF3DetailImage"
+                          class="estate-f3-detail-image estate-f3-cover-animated"
+                          src="../../assets/appartement/f2/interieur1.jpg"
+                          alt="Vue animée F2"
+                        />
+                      </div>
+                    </div>
+                  </div>
+                  <div class="estate-f3-plans-state" id="estateF2PlansState">
+                    <div class="estate-f3-detail-bottom-plans">
+                      <img
+                        class="estate-f3-bottom-plan is-clickable"
+                        src="../../assets/appartement/f2/f2-2d.png"
+                        alt="Plan F2 variante 1"
+                      />
+                      <img
+                        class="estate-f3-bottom-plan is-clickable"
+                        src="../../assets/appartement/f2/f2-3d.png"
+                        alt="Plan F2 variante 2"
+                      />
+                    </div>
+                  </div>
+
+                  <div
+                    class="estate-f3-modal"
+                    id="estateF3Modal"
+                    aria-hidden="true"
+                  >
+                    <button
+                      type="button"
+                      class="estate-f3-modal-close"
+                      id="estateF3ModalClose"
+                      aria-label="Fermer le modal"
+                    >
+                      ✕
+                    </button>
+
+                    <div class="estate-f3-modal-stage" id="estateF3ModalStage">
+                      <div class="estate-f3-modal-cube" id="estateF3ModalCube">
+                        <img
+                          id="estateF3ModalImage"
+                          class="estate-f3-modal-image"
+                          src="../../assets/appartement/f2/f2-3d.png"
+                          alt="Plan F2 en maquette"
+                        />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="estate-bottom-actions f2-view-actions">
+            <button
+              type="button"
+              class="estate-btn estate-btn-light"
+              id="f2PrevBtn"
+            >
+              ← Précédent
+            </button>
+
+            <button
+              type="button"
+              class="estate-btn estate-btn-primary"
+              id="f2NextBtn"
+            >
+              Suivant →
+            </button>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <script>
+      (function () {
+        const menu = document.getElementById("estateMenu");
+        const menuToggle = document.querySelector(".estate-menu-toggle");
+
+        if (menuToggle && menu) {
+          menuToggle.addEventListener("click", () => {
+            const isOpen = menu.classList.toggle("is-open");
+            menuToggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
+          });
+        }
+
+        const entryState = document.getElementById("estateF3Entry");
+        const imageWrap = document.getElementById("estateF3ImageWrap");
+        const cardsState = document.getElementById("estateF3CardsState");
+        const detailState = document.getElementById("estateF3DetailState");
+        const plansState = document.getElementById("estateF2PlansState");
+        const f2PrevBtn = document.getElementById("f2PrevBtn");
+        const f2NextBtn = document.getElementById("f2NextBtn");
+
+        let currentF2View = 1;
+
+        const detailTitle = document.getElementById("estateF3DetailTitle");
+        const detailImage = document.getElementById("estateF3DetailImage");
+        const backBtn = document.getElementById("estateF3BackBtn");
+        const detailImageClickable = document.getElementById(
+          "estateF3DetailImage",
+        );
+        const bottomPlanImages = document.querySelectorAll(
+          ".estate-f3-bottom-plan.is-clickable",
+        );
+        const modal = document.getElementById("estateF3Modal");
+        const modalClose = document.getElementById("estateF3ModalClose");
+        const modalImage = document.getElementById("estateF3ModalImage");
+        const modalCube = document.getElementById("estateF3ModalCube");
+        const modalStage = document.getElementById("estateF3ModalStage");
+
+        const hotspots = document.querySelectorAll(".estate-f3-hotspot");
+        const clickableCards = document.querySelectorAll(
+          ".estate-f3-card.is-clickable",
+        );
+
+        const f2InteriorImages = [
+          "../../assets/appartement/f2/interieur1.jpg",
+          "../../assets/appartement/f2/interieur2.jpg",
+          "../../assets/appartement/f2/interieur3.jpg",
+          "../../assets/appartement/f2/interieur4.jpg",
+        ];
+        let f2InteriorIndex = 0;
+        let f2SlideshowInterval = null;
+
+        function startF2Slideshow() {
+          if (!detailImage || f2SlideshowInterval) return;
+
+          f2SlideshowInterval = window.setInterval(() => {
+            f2InteriorIndex = (f2InteriorIndex + 1) % f2InteriorImages.length;
+            detailImage.src = f2InteriorImages[f2InteriorIndex];
+            detailImage.alt = "Vue animée F2";
+          }, 3000);
+        }
+
+        function resetF2Slideshow() {
+          if (!detailImage) return;
+          f2InteriorIndex = 0;
+          detailImage.src = f2InteriorImages[f2InteriorIndex];
+          detailImage.alt = "Vue animée F2";
+          startF2Slideshow();
+        }
+
+        function showF2View(view) {
+          currentF2View = view;
+
+          entryState.classList.remove("is-active");
+          detailState.classList.remove("is-active");
+          plansState.classList.remove("is-active");
+
+          if (view === 1) {
+            entryState.classList.add("is-active");
+          }
+
+          if (view === 2) {
+            detailTitle.textContent = "F2";
+            resetF2Slideshow();
+            detailState.classList.add("is-active");
+          }
+
+          if (view === 3) {
+            plansState.classList.add("is-active");
+          }
+        }
+
+        hotspots.forEach((hotspot) => {
+          hotspot.addEventListener("click", () => {
+            if (
+              !entryState ||
+              !imageWrap ||
+              !detailState ||
+              !detailTitle ||
+              !detailImage
+            )
+              return;
+
+            imageWrap.classList.add("is-zooming");
+
+            setTimeout(() => {
+              showF2View(2);
+            }, 650);
+          });
+        });
+
+        clickableCards.forEach((card) => {
+          card.addEventListener("click", () => {
+            if (!cardsState || !detailState || !detailTitle || !detailImage)
+              return;
+
+            const title = card.getAttribute("data-title") || "F2 : Type";
+
+            card.classList.add("is-zooming");
+            setTimeout(() => {
+              card.classList.remove("is-zooming");
+              detailTitle.textContent = title;
+              resetF2Slideshow();
+              cardsState.classList.remove("is-active");
+              detailState.classList.add("is-active");
+            }, 350);
+          });
+        });
+
+        if (backBtn) {
+          backBtn.addEventListener("click", () => {
+            if (!cardsState || !detailState) return;
+            detailState.classList.remove("is-active");
+            cardsState.classList.add("is-active");
+          });
+        }
+        if (f2PrevBtn) {
+          f2PrevBtn.addEventListener("click", () => {
+            if (currentF2View === 1) {
+              window.location.href = "./index.html";
+              return;
+            }
+
+            showF2View(currentF2View - 1);
+          });
+        }
+
+        if (f2NextBtn) {
+          f2NextBtn.addEventListener("click", () => {
+            if (currentF2View === 3) {
+              window.location.href = "./f3.html";
+              return;
+            }
+
+            showF2View(currentF2View + 1);
+          });
+        }
+
+        showF2View(1);
+
+        startF2Slideshow();
+
+        let rotateZ = 0;
+        let scale = 1;
+        const minScale = 0.6;
+        const maxScale = 3;
+        let isDragging = false;
+        let startX = 0;
+        let initialPinchDistance = 0;
+
+        function clamp(value, min, max) {
+          return Math.max(min, Math.min(max, value));
+        }
+
+        function getTouchDistance(touches) {
+          const dx = touches[0].clientX - touches[1].clientX;
+          const dy = touches[0].clientY - touches[1].clientY;
+          return Math.hypot(dx, dy);
+        }
+
+        function updateCubeTransform() {
+          if (!modalCube) return;
+          modalCube.style.transform = `rotate(${rotateZ}deg) scale(${scale})`;
+        }
+
+        function openModal() {
+          if (!modal || !modalImage) return;
+          modal.classList.add("is-open");
+          modal.setAttribute("aria-hidden", "false");
+          rotateZ = 0;
+          scale = 1;
+          updateCubeTransform();
+        }
+
+        function closeModal() {
+          if (!modal) return;
+          modal.classList.remove("is-open");
+          modal.setAttribute("aria-hidden", "true");
+          isDragging = false;
+        }
+
+        bottomPlanImages.forEach((img) => {
+          img.addEventListener("click", () => {
+            if (!modalImage) return;
+            modalImage.src = img.src;
+            modalImage.alt = img.alt || "Plan F2 en maquette";
+            openModal();
+          });
+        });
+
+        if (modalClose) {
+          modalClose.addEventListener("click", closeModal);
+        }
+
+        if (modal) {
+          modal.addEventListener("click", (event) => {
+            if (event.target === modal) closeModal();
+          });
+        }
+
+        if (modalStage) {
+          modalStage.addEventListener("mousedown", (event) => {
+            isDragging = true;
+            startX = event.clientX;
+          });
+
+          modalStage.addEventListener("wheel", (event) => {
+            event.preventDefault();
+            const delta = event.deltaY > 0 ? -0.08 : 0.08;
+            scale = clamp(scale + delta, minScale, maxScale);
+            updateCubeTransform();
+          });
+
+          modalStage.addEventListener("dblclick", () => {
+            scale = scale < 1.8 ? 2 : 1;
+            updateCubeTransform();
+          });
+
+          window.addEventListener("mouseup", () => {
+            isDragging = false;
+          });
+
+          window.addEventListener("mousemove", (event) => {
+            if (!isDragging) return;
+            const deltaX = event.clientX - startX;
+            startX = event.clientX;
+            rotateZ -= deltaX * 0.35;
+            updateCubeTransform();
+          });
+
+          modalStage.addEventListener(
+            "touchstart",
+            (event) => {
+              if (event.touches.length === 2) {
+                initialPinchDistance = getTouchDistance(event.touches);
+                isDragging = false;
+                return;
+              }
+
+              const touch = event.touches[0];
+              if (!touch) return;
+              isDragging = true;
+              startX = touch.clientX;
+            },
+            { passive: true },
+          );
+
+          window.addEventListener(
+            "touchmove",
+            (event) => {
+              if (event.touches.length === 2 && initialPinchDistance > 0) {
+                const currentDistance = getTouchDistance(event.touches);
+                const zoomFactor = currentDistance / initialPinchDistance;
+                scale = clamp(scale * zoomFactor, minScale, maxScale);
+                initialPinchDistance = currentDistance;
+                updateCubeTransform();
+                return;
+              }
+
+              if (!isDragging) return;
+              const touch = event.touches[0];
+              if (!touch) return;
+              const deltaX = touch.clientX - startX;
+              startX = touch.clientX;
+              rotateZ -= deltaX * 0.35;
+              updateCubeTransform();
+            },
+            { passive: true },
+          );
+
+          window.addEventListener("touchend", () => {
+            isDragging = false;
+            initialPinchDistance = 0;
+          });
+        }
+      })();
+    </script>
+  </body>
+</html>

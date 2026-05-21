@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Les Appartements Aetheria - Tranche 1</title>
+    <link rel="stylesheet" href="../../styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+  </head>
+  <body class="inner-page estate-page">
+    <main class="inner-shell estate-shell">
+      <div class="arc-bg light-arcs"></div>
+
+      <section class="estate-layout">
+        <aside class="estate-sidebar">
+          <img
+            class="estate-logo"
+            src="../../assets/logo-aetheria.png"
+            alt="Logo Aetheria"
+          />
+
+          <div class="estate-menu-mobile-head">
+            <button
+              class="estate-menu-toggle"
+              type="button"
+              aria-label="Afficher le menu"
+              aria-expanded="false"
+              aria-controls="estateMenu"
+            >
+              <i class="fa-solid fa-bars" aria-hidden="true"></i>
+            </button>
+            <span class="estate-menu-current">Tranche 1</span>
+          </div>
+
+          <nav class="estate-menu" id="estateMenu">
+            <a
+              href="../index.html"
+              class="estate-menu-item"
+              style="text-decoration: none; display: block"
+            >
+              <i class="fa-solid fa-house" aria-hidden="true"></i>
+              <span>Accueil</span>
+            </a>
+            <a
+              href="./index.html"
+              class="estate-menu-item is-active"
+              style="text-decoration: none; display: block"
+            >
+              <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
+              <span>Tranche 1</span>
+            </a>
+            <a
+              href="./f2.html"
+              class="estate-menu-item"
+              style="text-decoration: none; display: block"
+            >
+              <i class="fa-regular fa-building" aria-hidden="true"></i>
+              <span>Appartements F2</span>
+            </a>
+            <a
+              href="./f3.html"
+              class="estate-menu-item"
+              style="text-decoration: none; display: block"
+            >
+              <i class="fa-regular fa-building" aria-hidden="true"></i>
+              <span>Appartements F3</span>
+            </a>
+            <a
+              href="./f4.html"
+              class="estate-menu-item"
+              style="text-decoration: none; display: block"
+            >
+              <i class="fa-regular fa-building" aria-hidden="true"></i>
+              <span>Appartements F4</span>
+            </a>
+          </nav>
+        </aside>
+
+        <section class="estate-content">
+          <div class="estate-top-actions">
+            <a class="estate-btn estate-btn-light" href="../../projet.html"
+              >← Projet</a
+            >
+            <a
+              class="estate-btn estate-btn-primary"
+              href="../../villas/index.html"
+              >Villas AETHERIA →</a
+            >
+          </div>
+          <h1 class="estate-title">TRANCHE 1 - LES APPARTEMENTS</h1>
+
+          <div class="estate-stage">
+            <div class="estate-view is-active">
+              <div class="estate-map-wrap">
+                <div
+                  class="estate-home-visual"
+                  aria-label="Tranche 1 appartements Aetheria"
+                >
+                  <img
+                    class="estate-home-image"
+                    src="../../assets/appartement/tranche1.jpg"
+                    alt="Tranche 1 appartements Aetheria"
+                  />
+
+                  <button
+                    class="estate-f3-hotspot imm-9"
+                    style="bottom: 16%; left: 20%"
+                    aria-label="Entrée immeuble 9"
+                  ></button>
+                  <button
+                    type="button"
+                    class="estate-f3-hotspot imm-10"
+                    style="bottom: 18%; left: 10%"
+                    aria-label="Entrée immeuble 10"
+                  ></button>
+                  <button
+                    type="button"
+                    class="estate-f3-hotspot imm-11"
+                    style="top: 46%; left: 11%"
+                    aria-label="Entrée immeuble 11"
+                  ></button>
+                  <button
+                    type="button"
+                    class="estate-f3-hotspot imm-12"
+                    style="top: 55%; left: 17%"
+                    aria-label="Entrée immeuble 12"
+                  ></button>
+                  <button
+                    type="button"
+                    class="estate-f3-hotspot imm-13"
+                    style="top: 44%; left: 23%"
+                    aria-label="Entrée immeuble 13"
+                  ></button>
+                </div>
+
+                <div class="estate-appart-bar" id="estateAppartBar">
+                  <a
+                    href="./f2.html"
+                    class="estate-tranche-btn is-clickable"
+                    aria-pressed="false"
+                    style="text-decoration: none"
+                  >
+                    Appartements F2
+                  </a>
+                  <a
+                    href="./f3.html"
+                    class="estate-tranche-btn is-clickable"
+                    aria-pressed="false"
+                    style="text-decoration: none"
+                  >
+                    Appartements F3
+                  </a>
+                  <a
+                    href="./f4.html"
+                    class="estate-tranche-btn is-clickable"
+                    aria-pressed="false"
+                    style="text-decoration: none"
+                  >
+                    Appartements F4
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="estate-bottom-actions">
+            <a class="estate-btn estate-btn-light" href="../index.html"
+              >← Précédent</a
+            >
+            <a class="estate-btn estate-btn-primary" href="./f2.html"
+              >Suivant →</a
+            >
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <script>
+      (function () {
+        const menu = document.getElementById("estateMenu");
+        const menuToggle = document.querySelector(".estate-menu-toggle");
+
+        if (menuToggle && menu) {
+          menuToggle.addEventListener("click", () => {
+            const isOpen = menu.classList.toggle("is-open");
+            menuToggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
+          });
+        }
+      })();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,498 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Les Appartements Aetheria - Tranches</title>
+    <link rel="stylesheet" href="../styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+  </head>
+  <body class="inner-page estate-page">
+    <main class="inner-shell estate-shell">
+      <div class="arc-bg light-arcs"></div>
+
+      <section class="estate-layout">
+        <aside class="estate-sidebar">
+          <img
+            class="estate-logo"
+            src="../assets/logo-aetheria.png"
+            alt="Logo Aetheria"
+          />
+
+          <div class="estate-menu-mobile-head">
+            <button
+              class="estate-menu-toggle"
+              type="button"
+              aria-label="Afficher le menu"
+              aria-expanded="false"
+              aria-controls="estateMenu"
+            >
+              <i class="fa-solid fa-bars" aria-hidden="true"></i>
+            </button>
+            <span class="estate-menu-current">Accueil</span>
+          </div>
+
+          <nav class="estate-menu" id="estateMenu">
+            <button
+              class="estate-menu-item is-active"
+              type="button"
+              data-view="home"
+            >
+              <i class="fa-solid fa-house" aria-hidden="true"></i>
+              <span>Accueil</span>
+            </button>
+            <button class="estate-menu-item" type="button" data-view="gallery">
+              <i class="fa-regular fa-image" aria-hidden="true"></i>
+              <span>Galerie photos</span>
+            </button>
+            <button class="estate-menu-item" type="button" data-view="video">
+              <i class="fa-solid fa-circle-play" aria-hidden="true"></i>
+              <span>Visite virtuelle</span>
+            </button>
+            <button class="estate-menu-item" type="button" data-view="book">
+              <i class="fa-solid fa-book-open" aria-hidden="true"></i>
+              <span>Book de vente</span>
+            </button>
+            <button class="estate-menu-item" type="button" data-view="plans">
+              <i class="fa-solid fa-cube" aria-hidden="true"></i>
+              Plans type
+            </button>
+          </nav>
+        </aside>
+
+        <section class="estate-content">
+          <div class="estate-top-actions">
+            <a class="estate-btn estate-btn-light" href="../projet.html"
+              >← Projet</a
+            >
+            <a class="estate-btn estate-btn-primary" href="../villas/index.html"
+              >Villas AETHERIA →</a
+            >
+          </div>
+          <h1 class="estate-title">LES APPARTEMENTS AETHERIA</h1>
+
+          <div class="estate-stage">
+            <div class="estate-view is-active" data-view-panel="home">
+              <div class="estate-map-wrap">
+                <div
+                  class="estate-home-visual"
+                  aria-label="Accueil appartements Aetheria"
+                >
+                  <img
+                    id="estateHomeImage"
+                    class="estate-home-image intro-video-effect"
+                    src="../assets/appartement/cover.png"
+                    alt="Accueil appartements Aetheria"
+                  />
+                </div>
+
+                <div id="estateTrancheBar" class="estate-tranche-bar hidden">
+                  <a
+                    href="./tranche1/index.html"
+                    class="estate-tranche-btn is-active is-clickable"
+                    aria-label="Aller vers la tranche 1"
+                    style="
+                      text-decoration: none;
+                      display: inline-flex;
+                      align-items: center;
+                      justify-content: center;
+                    "
+                  >
+                    Tranche 1
+                  </a>
+                  <button type="button" class="estate-tranche-btn" disabled>
+                    Tranche 2
+                  </button>
+                  <button type="button" class="estate-tranche-btn" disabled>
+                    Tranche 3
+                  </button>
+                  <button type="button" class="estate-tranche-btn" disabled>
+                    Tranche 4
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="estate-view" data-view-panel="gallery">
+                <div class="estate-touch-slider-shell">
+                  <div class="estate-touch-slider" id="estateGalleryPages">
+                    <div class="estate-slider-page">
+                      <img
+                        src="../assets/appartement/galerie/img1.png"
+                        alt="Galerie appartement 1"
+                      />
+                    </div>
+                    <div class="estate-slider-page">
+                      <img
+                        src="../assets/appartement/galerie/img2.png"
+                        alt="Galerie appartement 2"
+                      />
+                    </div>
+                    <div class="estate-slider-page">
+                      <img
+                        src="../assets/appartement/galerie/img3.png"
+                        alt="Galerie appartement 3"
+                      />
+                    </div>
+                    <div class="estate-slider-page">
+                      <img
+                        src="../assets/appartement/galerie/img4.png"
+                        alt="Galerie appartement 4"
+                      />
+                    </div>
+                    <div class="estate-slider-page">
+                      <img
+                        src="../assets/appartement/galerie/img5.png"
+                        alt="Galerie appartement 5"
+                      />
+                    </div>
+                    <div class="estate-slider-page">
+                      <img
+                        src="../assets/appartement/galerie/img6.png"
+                        alt="Galerie appartement 6"
+                      />
+                    </div>
+                    <div class="estate-slider-page">
+                      <img
+                        src="../assets/appartement/galerie/img7.jpg"
+                        alt="Galerie appartement 7"
+                      />
+                    </div>
+                    <div class="estate-slider-page">
+                      <img
+                        src="../assets/appartement/galerie/img8.jpg"
+                        alt="Galerie appartement 8"
+                      />
+                    </div>
+                    <div class="estate-slider-page">
+                      <img
+                        src="../assets/appartement/galerie/img9.png"
+                        alt="Galerie appartement 9"
+                      />
+                    </div>
+                    <div class="estate-slider-page">
+                      <img
+                        src="../assets/appartement/galerie/img10.jpg"
+                        alt="Galerie appartement 8"
+                      />
+                    </div>
+
+                    <div class="estate-slider-page">
+                      <img
+                        src="../assets/appartement/galerie/img13.jpg"
+                        alt="Galerie appartement 8"
+                      />
+                    </div>
+                    <div class="estate-slider-page">
+                      <img
+                        src="../assets/appartement/galerie/img14.jpg"
+                        alt="Galerie appartement 8"
+                      />
+                    </div>
+                    <div class="estate-slider-page">
+                      <img
+                        src="../assets/appartement/galerie/img15.jpg"
+                        alt="Galerie appartement 8"
+                      />
+                    </div>
+
+                    <div class="estate-slider-page">
+                      <img
+                        src="../assets/appartement/galerie/img17.jpg"
+                        alt="Galerie appartement 8"
+                      />
+                    </div>
+                    <div class="estate-slider-page">
+                      <img
+                        src="../assets/appartement/galerie/img18.jpg"
+                        alt="Galerie appartement 8"
+                      />
+                    </div>
+                  </div>
+                </div>
+
+                
+            </div>
+
+            <div class="estate-view" data-view-panel="video">
+              <div class="estate-video-box estate-video-box-full">
+                <iframe
+                  src="https://vrstudio3d.com/aetheria"
+                  title="Visite virtuelle Aetheria"
+                  loading="lazy"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allow="fullscreen; autoplay; xr-spatial-tracking"
+                  allowfullscreen
+                ></iframe>
+              </div>
+            </div>
+
+            <div class="estate-view" data-view-panel="book">
+              <div class="estate-video-box estate-video-box-full">
+                <iframe
+                  src="https://vrstudio3d.com/aetheria/book/"
+                  title="Book de vente Aetheria"
+                  loading="lazy"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allow="fullscreen; autoplay; xr-spatial-tracking"
+                  allowfullscreen
+                ></iframe>
+              </div>
+            </div>
+
+            <div class="estate-view" data-view-panel="plans">
+              <div class="estate-touch-slider-shell">
+                <div class="estate-touch-slider plan" id="estatePlansPages">
+                    <div class="estate-slider-page">
+                      <img
+                        src="../assets/appartement/plan/type1.png"
+                        alt="Plan type 1"
+                      />
+                    </div>
+                    <div class="estate-slider-page">
+                      <img
+                        src="../assets/appartement/plan/type2.png"
+                        alt="Plan type 2"
+                      />
+                    </div>
+                    <div class="estate-slider-page">
+                      <img
+                        src="../assets/appartement/plan/type3.png"
+                        alt="Plan type 3"
+                      />
+                    </div>
+                    <div class="estate-slider-page">
+                      <img
+                        src="../assets/appartement/plan/type4.png"
+                        alt="Plan type 4"
+                      />
+                    </div>
+                    <div class="estate-slider-page">
+                      <img
+                        src="../assets/appartement/plan/type5.png"
+                        alt="Plan type 5"
+                      />
+                    </div>
+                </div>
+                
+              
+              </div>
+            </div>
+
+          <div class="estate-bottom-actions">
+            
+            <a class="estate-btn estate-btn-primary" href="./tranche1/index.html"
+              >Suivant →</a
+            >
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <script>
+      (function () {
+        const homeImage = document.getElementById("estateHomeImage");
+        const trancheBar = document.getElementById("estateTrancheBar");
+
+        if (homeImage && trancheBar) {
+          setTimeout(() => {
+            homeImage.src = "../assets/appartement/home.jpg";
+            homeImage
+              .closest(".estate-home-visual")
+              .classList.add("is-plan-view");
+            trancheBar.classList.remove("hidden");
+          }, 3000);
+        }
+
+        const menuItems = document.querySelectorAll(".estate-menu-item");
+        const panels = document.querySelectorAll(".estate-view");
+        const menu = document.getElementById("estateMenu");
+        const menuToggle = document.querySelector(".estate-menu-toggle");
+        const menuCurrentLabel = document.querySelector(".estate-menu-current");
+        const mobilePrevBtn = document.querySelector(".estate-mobile-prev");
+        const mobileNextBtn = document.querySelector(".estate-mobile-next");
+
+
+
+        const getItemLabel = (item) => {
+          const labelSpan = item.querySelector("span");
+          return labelSpan
+            ? labelSpan.textContent.trim()
+            : item.textContent.trim();
+        };
+
+        const setActiveView = (targetView) => {
+          menuItems.forEach((item) => {
+            const isTarget = item.dataset.view === targetView;
+            item.classList.toggle("is-active", isTarget);
+          });
+
+          panels.forEach((panel) => {
+            panel.classList.toggle(
+              "is-active",
+              panel.dataset.viewPanel === targetView,
+            );
+          });
+
+          const activeItem = Array.from(menuItems).find(
+            (item) => item.dataset.view === targetView,
+          );
+
+          const activeIndex = Array.from(menuItems).findIndex(
+            (item) => item.dataset.view === targetView,
+          );
+
+          if (menuCurrentLabel && activeItem) {
+            menuCurrentLabel.textContent = getItemLabel(activeItem);
+          }
+
+          if (mobilePrevBtn) {
+            mobilePrevBtn.disabled = activeIndex <= 0;
+          }
+
+          if (mobileNextBtn) {
+            mobileNextBtn.disabled =
+              activeIndex === -1 || activeIndex >= menuItems.length - 1;
+          }
+        };
+
+        menuItems.forEach((item) => {
+          item.addEventListener("click", () => {
+            setActiveView(item.dataset.view);
+
+            if (
+              menu &&
+              menuToggle &&
+              window.matchMedia("(max-width: 620px)").matches
+            ) {
+              menu.classList.remove("is-open");
+              menuToggle.setAttribute("aria-expanded", "false");
+            }
+          });
+        });
+
+        if (mobilePrevBtn) {
+          mobilePrevBtn.addEventListener("click", () => {
+            const activeIndex = Array.from(menuItems).findIndex((item) =>
+              item.classList.contains("is-active"),
+            );
+            if (activeIndex > 0) {
+              setActiveView(menuItems[activeIndex - 1].dataset.view);
+            }
+          });
+        }
+
+        if (mobileNextBtn) {
+          mobileNextBtn.addEventListener("click", () => {
+            const activeIndex = Array.from(menuItems).findIndex((item) =>
+              item.classList.contains("is-active"),
+            );
+            if (activeIndex < menuItems.length - 1) {
+              setActiveView(menuItems[activeIndex + 1].dataset.view);
+            }
+          });
+        }
+
+        if (menuToggle && menu) {
+          menuToggle.addEventListener("click", () => {
+            const isOpen = menu.classList.toggle("is-open");
+            menuToggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
+          });
+        }
+
+        const initialActiveItem =
+          Array.from(menuItems).find((item) =>
+            item.classList.contains("is-active"),
+          ) || menuItems[0];
+
+        if (initialActiveItem) {
+          setActiveView(initialActiveItem.dataset.view);
+        }
+
+        function initTouchSlider(sliderId, autoplay = true) {
+          const slider = document.getElementById(sliderId);
+          if (!slider) return;
+
+          const slides = slider.querySelectorAll(".estate-slider-page");
+          if (!slides.length) return;
+
+          let index = 0;
+          let isDown = false;
+          let startX = 0;
+          let scrollStart = 0;
+          let autoTimer = null;
+
+          function goToSlide(nextIndex) {
+            index = Math.max(0, Math.min(slides.length - 1, nextIndex));
+            slider.scrollTo({
+              left: slider.clientWidth * index,
+              behavior: "smooth",
+            });
+          }
+
+          function startAuto() {
+            if (!autoplay || autoTimer) return;
+
+            autoTimer = setInterval(() => {
+              if (index >= slides.length - 1) {
+                stopAuto();
+                return;
+              }
+
+              index = index + 1;
+              goToSlide(index);
+            }, 3500);
+          }
+
+          function stopAuto() {
+            if (!autoTimer) return;
+            clearInterval(autoTimer);
+            autoTimer = null;
+          }
+
+          slider.addEventListener("scroll", () => {
+            index = Math.round(slider.scrollLeft / slider.clientWidth);
+          });
+
+          slider.addEventListener("mousedown", (event) => {
+            isDown = true;
+            stopAuto();
+            slider.classList.add("is-dragging");
+            startX = event.pageX;
+            scrollStart = slider.scrollLeft;
+          });
+
+          window.addEventListener("mouseup", () => {
+            if (!isDown) return;
+            isDown = false;
+            slider.classList.remove("is-dragging");
+            goToSlide(Math.round(slider.scrollLeft / slider.clientWidth));
+            startAuto();
+          });
+
+          slider.addEventListener("mousemove", (event) => {
+            if (!isDown) return;
+            event.preventDefault();
+            const delta = event.pageX - startX;
+            slider.scrollLeft = scrollStart - delta;
+          });
+
+          slider.addEventListener("touchstart", stopAuto, { passive: true });
+
+          slider.addEventListener("touchend", () => {
+            goToSlide(Math.round(slider.scrollLeft / slider.clientWidth));
+            startAuto();
+          });
+
+          startAuto();
+        }
+
+        initTouchSlider("estateGalleryPages", true);
+        initTouchSlider("estatePlansPages", true);
+      })();
+    </script>
+  </body>
+</html>

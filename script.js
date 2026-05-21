@@ -1,7 +1,7 @@
 const screens = [
   document.getElementById("screen-1"),
   document.getElementById("screen-2"),
-  document.getElementById("screen-3"),
+  //document.getElementById("screen-3"),
 ];
 
 const prevBtn = document.getElementById("prevBtn");
@@ -13,7 +13,7 @@ let current = 0;
 function updateNav() {
   prevBtn.disabled = current === 0;
   nextBtn.disabled = current === screens.length - 1;
-  stepIndicator.textContent = `${current + 1} / ${screens.length}`;
+  // stepIndicator.textContent = `${current + 1} / ${screens.length}`;
 }
 
 function goTo(index) {

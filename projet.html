@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Le Projet - Version A | Aetheria</title>
+    <title>Le Projet Aetheria</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body class="inner-page projet-a-page">
@@ -13,69 +13,140 @@
       <header class="env-topbar">
         <img
           class="env-topbar-logo"
-          src="assets/logo-aetheria.png.png"
+          src="assets/logo-aetheria.png"
           alt="Logo Aetheria"
         />
         <a class="env-home" href="index.html" aria-label="Accueil">⌂</a>
       </header>
 
       <section class="projet-a-main">
-        <h1 class="projet-a-title">LE PROJET — VERSION A</h1>
+        <h1 class="projet-a-title">LE PROJET</h1>
 
         <div class="projet-a-grid">
+          <article class="projet-a-visual">
+            <div class="projet-a-slider" id="projetEquipementsSlider">
+              <img
+                class="projet-a-slide is-active"
+                src="assets/equipements/allees_pietonnes.png"
+                alt="Allées piétonnes"
+              />
+              <img
+                class="projet-a-slide is-active"
+                src="assets/equipements/allees_pietonnes2.png"
+                alt="Allées piétonnes"
+              />
+              <img
+                class="projet-a-slide"
+                src="assets/equipements/centre_commercial.jpg"
+                alt="Centre commercial"
+              />
+              <img
+                class="projet-a-slide"
+                src="assets/equipements/centre_commercial2.jpg"
+                alt="Centre commercial"
+              />
+              <img
+                class="projet-a-slide"
+                src="assets/equipements/espace_jeu_enfants.jpg"
+                alt="Espaces de jeux pour enfants"
+              />
+              <img
+                class="projet-a-slide"
+                src="assets/equipements/espace_jeu_enfants1.png"
+                alt="Espaces de jeux pour enfants"
+              />
+              <img
+                class="projet-a-slide"
+                src="assets/equipements/espace_jeu_enfants2.png"
+                alt="Espaces de jeux pour enfants"
+              />
+              <img
+                class="projet-a-slide"
+                src="assets/equipements/espace_jeu_enfants3.png"
+                alt="Espaces de jeux pour enfants"
+              />
+              <img
+                class="projet-a-slide"
+                src="assets/equipements/piscine.png"
+                alt="Piscine"
+              />
+              <img
+                class="projet-a-slide"
+                src="assets/equipements/piscine1.png"
+                alt="Piscine"
+              />
+              <img
+                class="projet-a-slide"
+                src="assets/equipements/piscine2.png"
+                alt="Piscine"
+              />
+              <img
+                class="projet-a-slide"
+                src="assets/equipements/piscine3.png"
+                alt="Piscine"
+              />
+              <img
+                class="projet-a-slide"
+                src="assets/equipements/terrain_paddle.jpg"
+                alt="Terrains paddle"
+              />
+              <img
+                class="projet-a-slide"
+                src="assets/equipements/terrain_paddle1.png"
+                alt="Terrains paddle"
+              />
+              <img
+                class="projet-a-slide"
+                src="assets/equipements/petanque1.png"
+                alt="Terrain de pétanque"
+              />
+            </div>
+          </article>
+
           <article class="projet-a-copy">
-            <h2>Un art de vivre entre mer et nature</h2>
+            <h2>Une signature résidentielle entre luxe et sérénité</h2>
             <p>
-              Aetheria est pensé comme un quartier résidentiel premium,
-              structuré autour d’un paysage central, d’architectures élégantes
-              et de parcours de mobilité douce.
+              Pensé comme un lieu de vie d’exception, ÆTHERIA réunit villas
+              contemporaines et appartements lumineux dans un environnement
+              paysager inspiré de la nature et du bien-être.
             </p>
 
             <ul class="projet-a-points">
-              <li>Architecture contemporaine et finitions haut de gamme</li>
-              <li>Organisation en tranches cohérentes et évolutives</li>
-              <li>Espaces verts et promenades intégrés au masterplan</li>
-              <li>Services de proximité à quelques minutes à pied</li>
+              <li>Architecture moderne aux lignes sobres et intemporelles</li>
+              <li>Espaces intérieurs baignés de lumière naturelle</li>
+              <li>Résidences sécurisées avec piscines et espaces verts</li>
+              <li>Ambiance résidentielle élégante à proximité de la plage</li>
             </ul>
           </article>
-
-          <article class="projet-a-visual">
-            <div class="projet-a-image">
-              <div class="projet-a-badge">MASTERPLAN</div>
-            </div>
-
-            <div class="projet-a-stats">
-              <div class="stat">
-                <span class="value">3</span>
-                <span class="label">Tranches</span>
-              </div>
-              <div class="stat">
-                <span class="value">+120</span>
-                <span class="label">Unités</span>
-              </div>
-              <div class="stat">
-                <span class="value">+8 000</span>
-                <span class="label">m² paysagers</span>
-              </div>
-            </div>
-          </article>
-        </div>
-
-        <div class="projet-switch">
-          <a class="env-btn env-btn-light" href="projet2.html"
-            >Voir Version C</a
-          >
         </div>
 
         <div class="env-actions">
           <a class="env-btn env-btn-light" href="environnement.html"
             >← Environnement</a
           >
-          <a class="env-btn env-btn-primary" href="appartements.html"
-            >Les appartements →</a
+          <a class="env-btn env-btn-primary" href="villas/index.html"
+            >Les Villas AETHERIA →</a
           >
         </div>
       </section>
     </main>
+
+    <script>
+      (function () {
+        const slider = document.getElementById("projetEquipementsSlider");
+        if (!slider) return;
+
+        const slides = slider.querySelectorAll(".projet-a-slide");
+        if (!slides.length) return;
+
+        let activeIndex = 0;
+
+        window.setInterval(() => {
+          slides[activeIndex].classList.remove("is-active");
+          activeIndex = (activeIndex + 1) % slides.length;
+          slides[activeIndex].classList.add("is-active");
+        }, 3200);
+      })();
+    </script>
   </body>
 </html>

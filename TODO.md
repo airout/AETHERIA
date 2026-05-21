@@ -1,31 +1,7 @@
-# TODO - Site Aetheria (maquette)
+# TODO - Terra view navigation fix (villas/tranche1/terra.html)
 
-- [x] Initialiser la structure du projet (index.html, styles.css, script.js)
-- [x] Créer l'écran 1 (splash/logo sur fond bleu)
-- [x] Créer l'écran 2 (welcome + CTA commencer l'expérience)
-- [x] Créer l'écran 3 (fond clair + cartes de navigation)
-- [x] Ajouter transitions entre écrans (clic/tap)
-- [x] Finaliser responsive tablette/desktop
-- [x] Corriger affichage plein écran (suppression fond beige + conteneur full viewport)
-- [x] Renforcer responsive tablette/mobile (typos, espacements, cartes)
-- [x] Recentrer les 4 cartes sur une seule ligne (style maquette tablette)
-- [x] Ajouter navigation Précédent / Suivant entre écrans
-- [x] Ajouter indicateur d'étape (1/3, 2/3, 3/3)
-- [x] Intégrer les assets réels (logo + images cartes)
-- [x] Déplacer la navigation en bas de l'écran
-- [x] Rendre les cartes cliquables vers pages dédiées
-- [x] Corriger visibilité du logo sur fond bleu
-- [x] Corriger la fidélité des couleurs des images de cartes
-- [x] Remonter le CTA de l'écran 2 pour éviter le chevauchement avec la navigation
-- [x] Améliorer la lisibilité des textes sur les 3 dernières cartes (style maquette)
-- [x] Créer les pages : environnement, projet, appartements, pavillons
-- [x] Ajouter un template visuel cohérent pour les pages internes
-- [x] Relier chaque page interne avec un bouton retour vers l'accueil
-- [x] Centrer verticalement les composants de la page Environnement
-- [x] Ajuster le layout Environnement (titre plus haut, hauteur vidéo/contenu, marge avant boutons)
-- [x] Implémenter la maquette réelle de la page Projet (Version A)
-- [x] Créer une version alternative de la page Projet (Version C) dans `projet2.html`
-- [x] Comparer les deux versions Projet (A vs C)
-- [x] Implémenter la maquette réelle de la page Appartements
-- [x] Implémenter la maquette réelle de la page Pavillons / Villas
-- [x] Aligner fidèlement Appartements/Villas sur la maquette finale (sidebar + plan interactif)
+- [x] Add explicit JS view-state navigation (vue1 / vue2 / vue3)
+- [x] Hotspot click: show vue2 and hide vue1
+- [x] "Voir plans types" click: show vue3 and hide vue2
+- [x] Remove dead JS reference to missing back button
+- [ ] Verify behavior flow in terra page
